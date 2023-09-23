@@ -4,5 +4,5 @@ Welcome to the bitcoin wiki!
 
 [![Pylint](https://github.com/gilbertalgordo/bitcoin/actions/workflows/pylint.yml/badge.svg)](https://github.com/gilbertalgordo/bitcoin/actions/workflows/pylint.yml)
 
-
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/bitcoin/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/bitcoin/actions/workflows/msvc.yml)
 
